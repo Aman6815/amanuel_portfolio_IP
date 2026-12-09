@@ -404,122 +404,130 @@
         <!-- SECTION 5: Skills with three list types (Lab 6) -->
         <section id="skills">
             <h2>Technical Skills</h2>
-            <!-- Unordered list (<ul>, bullets). A nested <ul> goes INSIDE its parent <li>, before </li> closes -->
-            <ul>
-                <li><strong>Programming Languages</strong>
+            <div class="skills-grid">
+                <div>
+                    <!-- Unordered list (<ul>, bullets). A nested <ul> goes INSIDE its parent <li>, before </li> closes -->
                     <ul>
-                        <li>JavaScript</li>
-                        <li>Python</li>
-                        <li>Java</li>
-                        <li>C++</li>
+                        <li><strong>Programming Languages</strong>
+                            <ul>
+                                <li>JavaScript</li>
+                                <li>Python</li>
+                                <li>Java</li>
+                                <li>C++</li>
+                            </ul>
+                        </li>
+                        <li><strong>Web Development</strong>
+                            <ul>
+                                <li><abbr title="HyperText Markup Language">HTML</abbr></li>
+                                <li>CSS</li>
+                                <li>React</li>
+                                <li>Node.js and Express.js</li>
+                            </ul>
+                        </li>
+                        <li><strong>Databases</strong>
+                            <ul>
+                                <li>MySQL</li>
+                                <li>PostgreSQL</li>
+                                <li>MongoDB</li>
+                            </ul>
+                        </li>
+                        <li><strong>Tools and Concepts</strong>
+                            <ul>
+                                <li>Git and GitHub</li>
+                                <li>Visual Studio Code</li>
+                                <li>REST APIs</li>
+                                <li>Responsive design</li>
+                            </ul>
+                        </li>
                     </ul>
-                </li>
-                <li><strong>Web Development</strong>
-                    <ul>
-                        <li><abbr title="HyperText Markup Language">HTML</abbr></li>
-                        <li>CSS</li>
-                        <li>React</li>
-                        <li>Node.js and Express.js</li>
-                    </ul>
-                </li>
-                <li><strong>Databases</strong>
-                    <ul>
-                        <li>MySQL</li>
-                        <li>PostgreSQL</li>
-                        <li>MongoDB</li>
-                    </ul>
-                </li>
-                <li><strong>Tools and Concepts</strong>
-                    <ul>
-                        <li>Git and GitHub</li>
-                        <li>Visual Studio Code</li>
-                        <li>REST APIs</li>
-                        <li>Responsive design</li>
-                    </ul>
-                </li>
-            </ul>
-
-            <h3>Skill Levels</h3>
-            <p>
-                <label for="lvl-html">HTML</label>
-                <meter id="lvl-html" value="0.8" min="0" max="1">80%</meter>
-            </p>
-            <p>
-                <label for="lvl-python">Python</label>
-                <meter id="lvl-python" value="0.7" min="0" max="1">70%</meter>
-            </p>
-            <p>
-                <label for="lvl-js">JavaScript</label>
-                <meter id="lvl-js" value="0.6" min="0" max="1" low="0.3" high="0.7" optimum="1">60%</meter>
-            </p>
-            <p>
-                <label for="lvl-node">Node.js</label>
-                <meter id="lvl-node" value="0.5" min="0" max="1" low="0.3" high="0.7" optimum="1">50%</meter>
-            </p>
-            <!-- Skills chart, drawn by the script at the bottom of the page -->
-            <h3>Skill Levels Chart</h3>
-            <canvas id="skillsChart" width="300" height="150">Bar chart of my skill levels: HTML, Python, JavaScript and Node.js</canvas>
-
-            <!-- Ordered list (<ol>, numbers) because the order of steps matters -->
-            <h3>My Learning Roadmap</h3>
-            <ol>
-                <li>Strengthen HTML structure and semantic elements</li>
-                <li>Practice CSS layout and responsive design</li>
-                <li>Build interactive features with JavaScript and the DOM</li>
-                <li>Develop full-stack applications and connect them to databases</li>
-                <li>Test, document, and deploy my projects online</li>
-            </ol>
-
-            <!-- Description list: <dt> = term, <dd> = its explanation -->
-            <h3>Tools I Use</h3>
-            <dl>
-                <dt><strong>Visual Studio Code</strong></dt>
-                <dd>A code editor I use to write and organize my project files.</dd>
-                <dt><strong>Git</strong></dt>
-                <dd>A version-control tool for tracking changes in my code.</dd>
-                <dt><strong>GitHub</strong></dt>
-                <dd>A platform for hosting repositories and sharing my projects.</dd>
-                <dt><strong>REST APIs</strong></dt>
-                <dd>A way for applications to communicate by exchanging data through HTTP requests.</dd>
-                <dt><strong>Database systems</strong></dt>
-                <dd>Tools such as PostgreSQL and MongoDB that store and organize application data.</dd>
-            </dl>
+                </div>
+                <div>
+                    <h3>Skill Levels</h3>
+                    <p>
+                        <label for="lvl-html">HTML</label>
+                        <meter id="lvl-html" value="0.8" min="0" max="1">80%</meter>
+                    </p>
+                    <p>
+                        <label for="lvl-python">Python</label>
+                        <meter id="lvl-python" value="0.7" min="0" max="1">70%</meter>
+                    </p>
+                    <p>
+                        <label for="lvl-js">JavaScript</label>
+                        <meter id="lvl-js" value="0.6" min="0" max="1" low="0.3" high="0.7" optimum="1">60%</meter>
+                    </p>
+                    <p>
+                        <label for="lvl-node">Node.js</label>
+                        <meter id="lvl-node" value="0.5" min="0" max="1" low="0.3" high="0.7" optimum="1">50%</meter>
+                    </p>
+                    <!-- Skills chart, drawn by the script at the bottom of the page -->
+                    <h3>Skill Levels Chart</h3>
+                    <canvas id="skillsChart" width="300" height="150">Bar chart of my skill levels: HTML, Python, JavaScript and Node.js</canvas>
+                </div>
+                <div>
+                    <!-- Ordered list (<ol>, numbers) because the order of steps matters -->
+                    <h3>My Learning Roadmap</h3>
+                    <ol>
+                        <li>Strengthen HTML structure and semantic elements</li>
+                        <li>Practice CSS layout and responsive design</li>
+                        <li>Build interactive features with JavaScript and the DOM</li>
+                        <li>Develop full-stack applications and connect them to databases</li>
+                        <li>Test, document, and deploy my projects online</li>
+                    </ol>
+                </div>
+                <div>
+                    <!-- Description list: <dt> = term, <dd> = its explanation -->
+                    <h3>Tools I Use</h3>
+                    <dl>
+                        <dt><strong>Visual Studio Code</strong></dt>
+                        <dd>A code editor I use to write and organize my project files.</dd>
+                        <dt><strong>Git</strong></dt>
+                        <dd>A version-control tool for tracking changes in my code.</dd>
+                        <dt><strong>GitHub</strong></dt>
+                        <dd>A platform for hosting repositories and sharing my projects.</dd>
+                        <dt><strong>REST APIs</strong></dt>
+                        <dd>A way for applications to communicate by exchanging data through HTTP requests.</dd>
+                        <dt><strong>Database systems</strong></dt>
+                        <dd>Tools such as PostgreSQL and MongoDB that store and organize application data.</dd>
+                    </dl>
+                </div>
+            </div>
         </section>
 
         <!-- SECTION 6: Projects preview (Lab 5, Part B screenshots + Lab 3, Part C code) -->
         <section id="projects">
             <h2>Featured Projects</h2>
-            <article class="card">
-            <h3>FixMyArea</h3>
-            <img class="project-image" src="images/project-fixmyarea.png" alt="Screenshot of the FixMyArea home page with the headline “See a Problem? Report It.” and three cards: Report a Problem, Explore Problems, Track Progress" width="400" height="250">
-            <p>A project for residents to report community problems such as potholes and broken streetlights.</p>
-            </article>
-            <article class="card">
-            <h3>MediNear</h3>
-            <img class="project-image" src="images/project-medinear.png" alt="Screenshot of the MediNear home page with the headline “Find a pharmacy that has your medicine — right now.” and a medicine search form" width="400" height="250">
-            <p>A project intended to help people find nearby pharmacies that have the medicine they need.</p>
-            </article>
-            <article class="card">
-            <h3>eCommerce — Haroni Building</h3>
-            <img class="project-image" src="images/project-ecommerce.png" alt="Screenshot of the Haroni Online Market home page with a “Shop Local Products” banner and a Shop Now button" width="400" height="250">
-            <p>An online store concept that helps local vendors in Wolaita Sodo list products and reach customers.</p>
-            </article>
-            <article class="card">
-            <h3>Temadeg <span class="badge">New</span></h3>
-            <img class="project-image" src="images/project-temadeg.PNG" alt="Screenshot of the Temadeg tutoring platform home page, where families find verified tutors from KG to Grade 12" width="400" height="250">
-            <p>A tutoring platform that connects families with verified tutors.</p>
-            </article>
-            <article class="card">
-            <!-- <code> marks text as code; <pre> keeps spaces and line breaks.
-                 &lt; and &gt; display the < and > symbols (otherwise the browser reads them as tags) -->
-            <h3>My First Program</h3>
-            <p>The first thing I wrote in Python was <code>print("Hello, World!")</code>. Later I wrote this loop:</p>
-<pre><code># this loop prints a greeting three times, once for each value of i
+            <div class="project-grid">
+                <article class="card">
+                <h3>FixMyArea</h3>
+                <img class="project-image" src="images/project-fixmyarea.png" alt="Screenshot of the FixMyArea home page with the headline “See a Problem? Report It.” and three cards: Report a Problem, Explore Problems, Track Progress" width="400" height="250">
+                <p>A project for residents to report community problems such as potholes and broken streetlights.</p>
+                </article>
+                <article class="card">
+                <h3>MediNear</h3>
+                <img class="project-image" src="images/project-medinear.png" alt="Screenshot of the MediNear home page with the headline “Find a pharmacy that has your medicine — right now.” and a medicine search form" width="400" height="250">
+                <p>A project intended to help people find nearby pharmacies that have the medicine they need.</p>
+                </article>
+                <article class="card">
+                <h3>eCommerce — Haroni Building</h3>
+                <img class="project-image" src="images/project-ecommerce.png" alt="Screenshot of the Haroni Online Market home page with a “Shop Local Products” banner and a Shop Now button" width="400" height="250">
+                <p>An online store concept that helps local vendors in Wolaita Sodo list products and reach customers.</p>
+                </article>
+                <article class="card">
+                <h3>Temadeg <span class="badge">New</span></h3>
+                <img class="project-image" src="images/project-temadeg.PNG" alt="Screenshot of the Temadeg tutoring platform home page, where families find verified tutors from KG to Grade 12" width="400" height="250">
+                <p>A tutoring platform that connects families with verified tutors.</p>
+                </article>
+                <article class="card">
+                <!-- <code> marks text as code; <pre> keeps spaces and line breaks.
+                     &lt; and &gt; display the < and > symbols (otherwise the browser reads them as tags) -->
+                <h3>My First Program</h3>
+                <p>The first thing I wrote in Python was <code>print("Hello, World!")</code>. Later I wrote this loop:</p>
+    <pre><code># this loop prints a greeting three times, once for each value of i
 for i in range(3):
     print("Hello", i)
 </code></pre>
-            <p>The same idea in C++:</p>
-<pre><code>#include &lt;iostream&gt;
+                <p>The same idea in C++:</p>
+    <pre><code>#include &lt;iostream&gt;
 
 int main() {
     for (int i = 0; i &lt; 3; i++) {
@@ -528,7 +536,8 @@ int main() {
     return 0;
 }
 </code></pre>
-            </article>
+                </article>
+            </div>
             <p><a href="projects.html">See project details and GitHub repositories →</a></p>
         </section>
 

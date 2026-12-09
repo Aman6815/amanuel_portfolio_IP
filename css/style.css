@@ -536,3 +536,21 @@ footer p:only-child {
     background-color: white;
     border: 1px solid #d5dde8;
 }
+
+/* ---------- Lab 24: Grid ---------- */
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+}
+
+.project-grid .card {
+    margin: 0;   /* the gap does the spacing now */
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 2rem;
+    row-gap: 1rem;
+}
