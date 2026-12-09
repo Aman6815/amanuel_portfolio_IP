@@ -28,7 +28,7 @@
     <!-- HEADER + NAVIGATION MENU (Lab 4, Part B).
          href="#about" jumps to the element with id="about" on THIS page;
          href="projects.html" opens the second page (relative link). -->
-    <header>
+    <header id="top">
         <!-- Logo, drawn by the script at the bottom of the page -->
         <canvas id="logo" width="120" height="120">Amanuel Alemayehu logo</canvas>
         <h1>Hello, I'm Amanuel Alemayehu.</h1>
@@ -49,15 +49,16 @@
         <a class="btn" href="projects.html">View My Projects</a>
         <!-- "download" makes the browser save the PDF instead of opening it (Lab 4) -->
         <a class="btn" href="files/cv.pdf" download>Download My <abbr title="Curriculum Vitae">CV</abbr> (PDF)</a>
-        <nav aria-label="Main navigation">
-            <a class="brand" href="index.html">Amanuel Alemayehu</a>
-            <a href="#about">About</a>
-            <a href="#skills">Skills</a>
-            <a href="projects.html">Projects</a>
-            <a href="#education">Education</a>
-            <a href="#contact">Contact</a>
-        </nav>
     </header>
+
+    <nav aria-label="Main navigation">
+        <a class="brand" href="index.html">Amanuel Alemayehu</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="projects.html">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+    </nav>
 
     <!-- MAIN: the page's main content, split into <section> blocks -->
     <main>
@@ -502,7 +503,7 @@
             <p>An online store concept that helps local vendors in Wolaita Sodo list products and reach customers.</p>
             </article>
             <article class="card">
-            <h3>Temadeg</h3>
+            <h3>Temadeg <span class="badge">New</span></h3>
             <img class="project-image" src="images/project-temadeg.PNG" alt="Screenshot of the Temadeg tutoring platform home page, where families find verified tutors from KG to Grade 12" width="400" height="250">
             <p>A tutoring platform that connects families with verified tutors.</p>
             </article>
@@ -698,5 +699,7 @@ int main() {
             chartCtx.fillText(skills[i].name, x + 25, 145);
         }
     </script>
+
+    <a href="#top" class="back-to-top">↑ Top</a>
 </body>
 </html>
