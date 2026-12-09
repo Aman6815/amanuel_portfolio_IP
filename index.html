@@ -31,24 +31,26 @@
     <header id="top">
         <!-- Logo, drawn by the script at the bottom of the page -->
         <canvas id="logo" width="120" height="120">Amanuel Alemayehu logo</canvas>
-        <h1>Hello, I'm Amanuel Alemayehu.</h1>
         <!-- Profile photo (Lab 5): src = path relative to this file; alt = text for screen readers or when the image fails to load -->
         <img class="profile-photo" src="images/profile.jpg"
              alt="Portrait of Amanuel Alemayehu"
              title="Amanuel Alemayehu" width="200" height="200">
-        <p class="tagline">Software Engineering student · <abbr title="Addis Ababa Science and Technology University">AASTU</abbr></p>
-        <!-- Hire me button and its pop-up -->
-        <button type="button" class="btn" onclick="document.getElementById('hireDialog').showModal()">Hire me</button>
-        <dialog id="hireDialog">
-            <h2>Open to internships and freelance work</h2>
-            <p>I am open to internships and freelance web projects.</p>
-            <p><a href="#contact" onclick="document.getElementById('hireDialog').close()">Send me a message</a> or <a href="files/cv.pdf" download>download my <abbr title="Curriculum Vitae">CV</abbr></a>.</p>
-            <button type="button" onclick="document.getElementById('hireDialog').close()">Close</button>
-        </dialog>
-        <p>I am a third-year Software Engineering student at Addis Ababa Science and Technology University (AASTU), interested in building practical software and full-stack web applications.</p>
-        <a class="btn" href="projects.html">View My Projects</a>
-        <!-- "download" makes the browser save the PDF instead of opening it (Lab 4) -->
-        <a class="btn" href="files/cv.pdf" download>Download My <abbr title="Curriculum Vitae">CV</abbr> (PDF)</a>
+        <div class="hero-text">
+            <h1>Hello, I'm Amanuel Alemayehu.</h1>
+            <p class="tagline">Software Engineering student · <abbr title="Addis Ababa Science and Technology University">AASTU</abbr></p>
+            <p>I am a third-year Software Engineering student at Addis Ababa Science and Technology University (AASTU), interested in building practical software and full-stack web applications.</p>
+            <!-- Hire me button and its pop-up -->
+            <button type="button" class="btn" onclick="document.getElementById('hireDialog').showModal()">Hire me</button>
+            <a class="btn" href="projects.html">View My Projects</a>
+            <!-- "download" makes the browser save the PDF instead of opening it (Lab 4) -->
+            <a class="btn" href="files/cv.pdf" download>Download My <abbr title="Curriculum Vitae">CV</abbr> (PDF)</a>
+            <dialog id="hireDialog">
+                <h2>Open to internships and freelance work</h2>
+                <p>I am open to internships and freelance web projects.</p>
+                <p><a href="#contact" onclick="document.getElementById('hireDialog').close()">Send me a message</a> or <a href="files/cv.pdf" download>download my <abbr title="Curriculum Vitae">CV</abbr></a>.</p>
+                <button type="button" onclick="document.getElementById('hireDialog').close()">Close</button>
+            </dialog>
+        </div>
     </header>
 
     <nav aria-label="Main navigation">
@@ -534,16 +536,18 @@ int main() {
         <section id="contact">
             <h2>Contact Me</h2>
             <!-- <br> = line break inside one paragraph -->
-            <p>Address:<br>Addis Ababa,<br>Ethiopia</p>
-            <!-- mailto: opens the visitor's email app; tel: starts a phone call; https:// = absolute link to another website;
-                 target="_blank" opens a new tab, rel="noopener noreferrer" keeps that tab safe -->
-            <p>Email: <a href="mailto:amanuelalemayehuseta@gmail.com">amanuelalemayehuseta@gmail.com</a></p>
-            <p>Phone: <a href="tel:+251968157594">+251&nbsp;968&nbsp;157&nbsp;594</a></p>
-            <p>
-                <a href="https://github.com/Aman6815" target="_blank" rel="noopener noreferrer">GitHub</a> ·
-                <a href="https://www.linkedin.com/in/amanuel-alemayehu-516863446" target="_blank" rel="noopener noreferrer">LinkedIn</a> ·
-                <a href="https://aman6815.github.io/amanuel_portfolio_IP/" target="_blank" rel="noopener noreferrer">Live Portfolio</a>
-            </p>
+            <div class="contact-links">
+                <p>Address:<br>Addis Ababa,<br>Ethiopia</p>
+                <!-- mailto: opens the visitor's email app; tel: starts a phone call; https:// = absolute link to another website;
+                     target="_blank" opens a new tab, rel="noopener noreferrer" keeps that tab safe -->
+                <p>Email: <a href="mailto:amanuelalemayehuseta@gmail.com">amanuelalemayehuseta@gmail.com</a></p>
+                <p>Phone: <a href="tel:+251968157594">+251&nbsp;968&nbsp;157&nbsp;594</a></p>
+                <p>
+                    <a href="https://github.com/Aman6815" target="_blank" rel="noopener noreferrer">GitHub</a> ·
+                    <a href="https://www.linkedin.com/in/amanuel-alemayehu-516863446" target="_blank" rel="noopener noreferrer">LinkedIn</a> ·
+                    <a href="https://aman6815.github.io/amanuel_portfolio_IP/" target="_blank" rel="noopener noreferrer">Live Portfolio</a>
+                </p>
+            </div>
             <!-- IMAGE MAP (Lab 5, Part C): one image with three clickable areas.
                  usemap="#connectmap" links the image to the <map> named "connectmap".
                  rect coords = x1,y1 (top-left), x2,y2 (bottom-right); circle coords = centre-x, centre-y, radius -->
