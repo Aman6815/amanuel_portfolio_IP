@@ -687,6 +687,8 @@ int main() {
         // skills bar chart: each bar uses the value of its meter
         const chart = document.getElementById('skillsChart');
         const chartCtx = chart.getContext('2d');
+        const chartBlue = getComputedStyle(document.documentElement).getPropertyValue('--primary').trim();
+        const chartText = getComputedStyle(document.body).color;
 
         const skills = [
             { name: "HTML",    meter: "lvl-html" },
@@ -695,7 +697,7 @@ int main() {
             { name: "Node.js", meter: "lvl-node" }
         ];
 
-        chartCtx.fillStyle = "black";
+        chartCtx.fillStyle = chartText;
         chartCtx.fillRect(10, 130, 280, 1);   // baseline
 
         chartCtx.font = "12px Arial";
@@ -705,10 +707,10 @@ int main() {
             const height = value * 120;
             const x = 20 + i * 70;
 
-            chartCtx.fillStyle = "#1f5fa8";
+            chartCtx.fillStyle = chartBlue;
             chartCtx.fillRect(x, 130 - height, 50, height);   // y grows downward
 
-            chartCtx.fillStyle = "black";
+            chartCtx.fillStyle = chartText;
             chartCtx.fillText(skills[i].name, x + 25, 145);
         }
     </script>
